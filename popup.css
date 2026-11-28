@@ -1,0 +1,14 @@
+:root { color-scheme: light; font-family: Inter, system-ui, sans-serif; }
+body { width: 300px; margin: 0; color: #172033; background: #f7f9fc; }
+main { padding: 18px; }
+h1 { margin: 0 0 8px; font-size: 19px; }
+.brand { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+.brand img { border-radius: 10px; }
+.brand h1 { margin: 0; color: #172554; font-size: 22px; letter-spacing: -.5px; }
+.brand h1 span { color: #2f6fed; }
+.brand h1 strong { color: #ef4444; }
+p { margin: 0 0 14px; color: #586174; font-size: 13px; line-height: 1.45; }
+button { width: 100%; border: 0; border-radius: 9px; padding: 11px 14px; background: #1877f2; color: white; font-weight: 700; cursor: pointer; }
+button:hover { filter: brightness(.94); }
+button:disabled { opacity: .55; cursor: default; }
+#status { min-height: 18px; margin: 10px 0 0; color: #b42318; }

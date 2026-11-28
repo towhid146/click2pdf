@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title">
+  <title id="title">Click2PDF icon</title>
+  <defs>
+    <linearGradient id="bg" x1="72" y1="42" x2="442" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F80FF"/>
+      <stop offset="1" stop-color="#5146E5"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#172554" flood-opacity=".28"/>
+    </filter>
+  </defs>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bg)"/>
+  <g filter="url(#shadow)">
+    <path d="M139 86h165l76 76v240c0 18-14 32-32 32H139c-18 0-32-14-32-32V118c0-18 14-32 32-32Z" fill="#fff"/>
+    <path d="M304 86v58c0 14 11 25 25 25h51Z" fill="#DCE9FF"/>
+  </g>
+  <rect x="140" y="203" width="207" height="116" rx="19" fill="#DDEAFF"/>
+  <circle cx="184" cy="242" r="17" fill="#FFBE3D"/>
+  <path d="m140 302 52-50 36 33 37-43 82 77H140Z" fill="#3E7CE8"/>
+  <rect x="148" y="347" width="191" height="58" rx="19" fill="#EF4444"/>
+  <text x="243.5" y="387" text-anchor="middle" font-family="Arial, sans-serif" font-size="42" font-weight="800" fill="#fff">PDF</text>
+  <path d="m344 287 72 142 17-57 56-19-145-66Z" fill="#fff" stroke="#172554" stroke-width="12" stroke-linejoin="round"/>
+  <path d="m411 371 38 54" stroke="#172554" stroke-width="15" stroke-linecap="round"/>
+  <path d="M407 264v-35M438 276l25-25M445 309h35" stroke="#FFCB45" stroke-width="14" stroke-linecap="round"/>
+</svg>

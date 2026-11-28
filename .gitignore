@@ -1,0 +1,21 @@
+# Local build and test artifacts
+work/
+outputs/
+
+# Dependencies and environment files
+node_modules/
+.env
+.env.*
+!.env.example
+
+# Credentials and private keys
+*.pem
+*.key
+*.p12
+*.pfx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
